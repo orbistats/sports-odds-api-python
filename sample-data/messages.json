@@ -1,0 +1,4 @@
+[
+  {"version": 1, "createdAt": "29.12.2026, 10:00:00", "data": {"orbistatsId": "demo-1001", "dataType": "Livescore", "name": "Demo United - Sample City", "score": {"totalHomeScore": 1, "totalAwayScore": 0}, "markets": []}},
+  {"version": 2, "createdAt": "29.12.2026, 10:00:05", "data": {"orbistatsId": "demo-1001", "dataType": "InPlay", "name": "Demo United - Sample City", "score": "", "markets": [{"providerMarket": "Match Winner", "open": true, "bets": [{"name": "Home", "line": "", "price": "1.55"}, {"name": "Away", "line": "", "price": "5.20"}]}]}}
+]

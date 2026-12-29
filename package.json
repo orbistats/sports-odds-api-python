@@ -1,0 +1,8 @@
+{
+  "name": "orbistats-live-feed-starter",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": { "mock": "node mock/server.js", "stream": "node node/stream.js" },
+  "dependencies": { "ws": "8.18.0" }
+}
