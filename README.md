@@ -1,6 +1,4 @@
-<!-- Upload the banner to assets/banner.png, then remove this comment's markers around the next line.
-![Orbistats Live Feed Starter](assets/banner.png)
--->
+<img width="1672" height="941" alt="Emerald Odds API Toolkit Banners" src="https://github.com/user-attachments/assets/b8469a9f-c5ed-4aaa-bae6-a89ba37e351a" />
 
 # Orbistats Live Feed Starter: Live Scores and Odds API Examples (Python, Node.js)
 
